@@ -1,0 +1,12 @@
+File,Rows,Columns,Blank_Cells,Duplicate_Rows
+bim_ai_civil_engineering_dataset.csv,1000,28,0,0
+constraction_dataset.csv,1300,10,0,0
+construction_estimates.csv,1000,6,0,0
+Dataset_Checking_Report.csv,10,5,0,0
+project_delay_cost_overrun_summary_final.csv.xlsx,4000,7,24000,0
+project_delay_cost_overrun_summary_final_clean.csv,4000,7,0,0
+project_risk_raw_dataset.csv,4000,51,4190,0
+project_risk_raw_dataset_clean.csv,4000,51,0,0
+realistic_construction_estimates.csv,1000,8,0,0
+simulated_project_ev_metrics_final.csv.xlsx,72549,15,1015686,0
+simulated_project_ev_metrics_final_clean.csv,72549,15,0,0

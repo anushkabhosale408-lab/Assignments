@@ -1,0 +1,40 @@
+SKE IntelliPower – API Testing Report
+
+1. API Framework: Flask
+
+2. Models Tested:
+- Cost Prediction Model
+- Duration Prediction Model
+
+3. Test Results:
+
+Test 1: Home API
+Status Code: 200
+Result: Passed
+
+Test 2: Valid Prediction
+Status Code: 200
+Estimated Cost: 1056550.91
+Estimated Duration: 12.71 months
+Result: Passed
+
+Test 3: Negative Input
+Status Code: 400
+Result: Passed
+
+Test 4: Missing Input
+Status Code: 400
+Result: Passed
+
+Test 5: Non-Numeric Input
+Status Code: 400
+Result: Passed
+
+4. Conclusion:
+Both ML models loaded successfully and Flask API
+passed all five endpoint tests in Google Colab.
+
+5. Deployment Status:
+Local Windows deployment is blocked by Windows
+Application Control DLL restrictions.
+Public deployment and website integration are pending.
